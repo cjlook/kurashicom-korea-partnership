@@ -1,0 +1,22 @@
+/* Applied only when exporting PDF — full-bleed 16:9, no margins */
+@page {
+  size: 20in 11.25in;
+  margin: 0;
+}
+
+@media print {
+  html {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body.slide {
+    margin: 0 !important;
+    max-width: none !important;
+    max-height: none !important;
+    position: relative !important;
+  }
+}

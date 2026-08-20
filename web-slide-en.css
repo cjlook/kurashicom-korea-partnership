@@ -1,0 +1,114 @@
+/* English web preview — 960×540 canvas (scaled from Brandlogy 720×405) */
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body.slide {
+  margin: 0;
+  width: 960px;
+  height: 540px;
+  transform-origin: top left;
+}
+
+.logo {
+  display: none !important;
+}
+
+.zone-header {
+  left: 24pt;
+  right: 24pt;
+  top: 18pt;
+  justify-content: flex-start;
+}
+
+.zone-headline {
+  left: 24pt;
+  right: 24pt;
+  top: 50pt;
+}
+
+.zone-headline p {
+  font-size: 26pt;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.zone-subtitle {
+  left: 24pt;
+  right: 24pt;
+  top: 112pt;
+}
+
+.zone-subtitle p {
+  font-size: 12pt;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.zone-body {
+  left: 24pt;
+  right: 24pt;
+  top: 144pt;
+  height: 234pt;
+}
+
+body.slide.no-subtitle .zone-subtitle {
+  display: none;
+}
+
+body.slide.no-subtitle .zone-headline p {
+  font-size: 28pt;
+}
+
+body.slide.no-subtitle .zone-body {
+  top: 92pt;
+  height: 280pt;
+}
+
+.zone-footer {
+  left: 24pt;
+  right: 24pt;
+  top: 386pt;
+  width: auto;
+}
+
+.zone-footer p {
+  font-size: 10pt;
+}
+
+.card h3 p {
+  font-size: 14pt;
+}
+
+li p {
+  font-size: 12pt;
+}
+
+.kpi .num p {
+  font-size: 30pt;
+}
+
+.quote-box {
+  padding: 22pt;
+}
+
+.quote-box .q p {
+  font-size: 20pt;
+}
+
+.cover-hero .big p {
+  font-size: 36pt;
+}
+
+.cover-hero .lead p {
+  font-size: 15pt;
+}
+
+body.closing .quote-box .q p {
+  font-size: 22pt;
+}
