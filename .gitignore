@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+output/
+tmp/
+dist/
+web/.verify-screenshots/
+web/slides-ko/
+__pycache__/
+*.pyc

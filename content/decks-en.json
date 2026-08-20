@@ -1,0 +1,164 @@
+[
+  {
+    "type": "cover",
+    "badge": "PARTNERSHIP",
+    "title": "Kurashicom Korea Partnership Proposal",
+    "subtitle": "Preserving the brand worldview, building the Korean operating layer",
+    "tagline": "Create a life that truly fits."
+  },
+  {
+    "type": "bullets",
+    "badge": "STRATEGIC FIT",
+    "title": "Why Kurashicom can resonate in Korea now",
+    "subtitle": "Korea is changing, and Kurashicom's worldview may become more relevant over time.",
+    "items": [
+      "Korea is becoming an aging society, and more customers are looking for calm, trustworthy, and thoughtful lifestyle brands.",
+      "Kurashicom's worldview - products, stories, media, and trust - can speak to this shift without changing its identity.",
+      "We are deeply attracted to Kurashicom's management philosophy, and have followed its interviews, podcasts, and public content closely.",
+      "In the AI era, language, border, and resource barriers are becoming easier to cross, making careful cross-border collaboration more realistic than before."
+    ],
+    "sowhat": "Korea does not need a remade Kurashicom. It needs a careful bridge to experience Kurashicom as it is."
+  },
+  {
+    "type": "trust_cards",
+    "badge": "LONG-TERM VIEW",
+    "title": "A long-term shareholder ready to partner in Korea",
+    "subtitle": "We have followed Kurashicom closely since 2023, with respect for its brand, culture, and path.",
+    "cards": [
+      {
+        "heading": "Since 2023",
+        "text": "Since 2023, we have invested in Kurashicom's listed shares through Noah Investment Management."
+      },
+      {
+        "heading": "Close understanding",
+        "text": "We have followed Kurashicom's interviews, podcasts, public content, and management philosophy closely - not as a short-term opportunity, but as a company we genuinely respect."
+      },
+      {
+        "heading": "Korea perspective",
+        "text": "Because of this long-term attention, we believe we are one of the teams in Korea that understands Kurashicom most deeply."
+      },
+      {
+        "heading": "Open partnership",
+        "text": "After seeing Kurashicom's recent interest in the Korean market, we would like to become its Korea partner. The structure is open, from a light advisor role to a strong-binding JV."
+      }
+    ],
+    "sowhat": "We are approaching as a long-term believer who wants to help Korea experience Kurashicom properly."
+  },
+  {
+    "type": "entity",
+    "badge": "TEAM",
+    "title": "Our companies",
+    "subtitle": "A family business, an investment manager, and an AX solution company - built for long-term execution",
+    "hide_parent": true,
+    "parent": {"title": "Holding Company", "lead": "Long-term shareholder · investment and operating group"},
+    "units": [
+      {"name": "Hankang Chemical", "name_ko": "한강유화", "tag": "Chemical Distribution", "since": "2001", "url": "http://www.hankangchem.com/", "lines": ["Family business · Major shareholder", "Specialty chemical distribution across Korea"]},
+      {"name": "Noah Investment Management", "name_ko": "노아투자일임", "tag": "Investment Management", "since": "2020", "url": "https://www.noaham.com/en/", "lines": ["Major shareholder · CEO", "Licensed investment management for domestic and international equities"]},
+      {"name": "Broccoli AI", "name_ko": "Broccoli AI", "tag": "AX Solution Company", "since": "2025", "url": "https://broccoliai.kr/", "lines": ["Major shareholder · CEO", "Enterprise data intelligence, workflow automation, and security readiness"]}
+    ],
+    "sowhat": ""
+  },
+  {
+    "type": "quote",
+    "badge": "VIEW",
+    "title": "Our view of Kurashicom Korea",
+    "quote": "We do not want to change Kurashicom for Korea. We want to help Korean customers experience Kurashicom as it is.",
+    "attribution": "Brand-first Korea expansion"
+  },
+  {
+    "type": "operations_combined",
+    "badge": "OPERATE",
+    "title": "What we can operate in Korea",
+    "subtitle": "Integrated Korean operating capabilities and an example path forward.",
+    "operations": [
+      "Landing & site operations: Korean landing pages and scalable operations, from limited openings to full-site rollout",
+      "Localized content: Korean copy, subtitles, and content repurposing",
+      "Channel distribution: Naver, Instagram, YouTube, Kakao, communities, and viral/community planning",
+      "Offline activations: Popup events, offline touchpoints, and flagship-store opening and operations",
+      "Customer operations: Korean CS, FAQs, reviews, returns, and direct-purchase experience improvement"
+    ],
+    "phases_label": "Example phased model",
+    "phases": [
+      "Phase 1: Explore the partnership fit through a small, focused collaboration.",
+      "Phase 2: Shape the Korean experience while preserving Kurashicom's brand language and worldview.",
+      "Phase 3: Expand the scope only where the collaboration proves valuable for both teams.",
+      "Phase 4: Define the right long-term partnership structure together when the timing is right."
+    ],
+    "sowhat": "The sequence and scope would be shaped together with Kurashicom."
+  },
+  {
+    "type": "awareness_proposal",
+    "badge": "OPERATE",
+    "chapter": "06 · KOREA OPERATIONS · EXAMPLE",
+    "title": "Brand marketing in Korea",
+    "subtitle": "Post-market-entry scenario · Introduce Kurashicom at a Korean Bridge Association national competition",
+    "stamp": "EXAMPLE",
+    "stamp_sub": "POST-ENTRY CASE",
+    "fit": [
+      {
+        "heading": "High-fit national audience",
+        "text": "A national competition brings together enthusiastic participants from across Korea, with many women in their 40s–60s — a promising audience for thoughtful lifestyle discovery."
+      },
+      {
+        "heading": "Department-store context",
+        "text": "Bridge education in Korea has grown through department-store culture centers, and recent national tournaments have partnered with Hyundai Department Store."
+      },
+      {
+        "heading": "Built-in brand moment",
+        "text": "Some competition events make room for short partner-brand introductions before play, creating a natural moment for product discovery, story, and conversation."
+      }
+    ],
+    "activation_title": "Kurashicom competition roadshow",
+    "activation_note": "Use one national competition as a focused marketing moment, then adapt the format for other major events and department-store venues.",
+    "activation": [
+      {
+        "heading": "Curated product showcase",
+        "text": "Present a focused selection of everyday products that clearly express Kurashicom's worldview."
+      },
+      {
+        "heading": "Pre-competition brand story",
+        "text": "Introduce the brand, its content, and the life it proposes before competition play begins."
+      },
+      {
+        "heading": "Pop-up to roadshow",
+        "text": "Create an on-site product experience, then extend the format to selected competitions and department-store locations."
+      }
+    ],
+    "sowhat": "After market entry, a national competition can introduce Kurashicom's brand, products, and worldview to a high-fit audience.",
+    "sources": [
+      {
+        "label": "KCBL official site",
+        "url": "http://www.kcbl.org/m/main/main.php"
+      },
+      {
+        "label": "Hyundai Department Store bridge event",
+        "url": "https://www.mk.co.kr/news/sports/12061863"
+      },
+      {
+        "label": "Bridge education interview",
+        "url": "https://bravo.etoday.co.kr/view/atc_view/18528"
+      }
+    ]
+  },
+  {
+    "type": "bullets",
+    "badge": "BRAND",
+    "chapter": "07 · BRAND CONTROL",
+    "title": "Brand control principle",
+    "subtitle": "",
+    "items": [
+      "Brand worldview, visual tone, product philosophy, and core message remain controlled by Kurashicom.",
+      "Korea partner only adds the local operating layer.",
+      "Japanese original content becomes the core marketing asset.",
+      "Korean execution should feel like a bridge, not a remake."
+    ],
+    "sowhat": "Kurashicom leads the brand. We build the Korean operating layer around it."
+  },
+  {
+    "type": "quote",
+    "badge": "CLOSING",
+    "chapter": "08 · CLOSING",
+    "title": "Closing message",
+    "quote": "As a long-term shareholder and close observer since 2023, we hope to become Kurashicom's trusted partner in Korea - starting small, learning carefully, and building the right long-term structure together."
+  }
+]

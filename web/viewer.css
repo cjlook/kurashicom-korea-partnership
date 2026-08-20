@@ -1,0 +1,67 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font-family: Pretendard, system-ui, sans-serif; background: #f2f3f5; color: #222; }
+
+.toolbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 12px 20px; background: #fff; border-bottom: 1px solid #e5e7eb;
+  position: sticky; top: 0; z-index: 10;
+}
+.toolbar-pager {
+  justify-content: center;
+  gap: 20px;
+}
+.toolbar-pager button {
+  font-family: inherit;
+  font-size: 13px;
+  border-radius: 9999px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+.toolbar-pager button:hover {
+  background: #f2f3f5;
+}
+#counter {
+  font-size: 13px;
+  color: #45515e;
+  min-width: 56px;
+  text-align: center;
+}
+
+.stage {
+  display: flex; align-items: center; justify-content: center;
+  min-height: calc(100vh - 120px); padding: 24px;
+}
+body.lang-en .stage {
+  padding: 0;
+  height: calc(100vh - 49px);
+  min-height: 0;
+  background: #eef0f2;
+}
+body.lang-en .frame-wrap {
+  width: min(100vw, calc((100vh - 49px) * 16 / 9));
+  max-width: 100vw;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 0;
+  box-shadow: none;
+}
+.frame-wrap {
+  width: min(96vw, 1280px);
+  aspect-ratio: 16 / 9;
+  background: #181e25;
+  border-radius: 12px;
+  box-shadow: rgba(0,0,0,0.12) 0 12px 32px;
+  overflow: hidden;
+  position: relative;
+}
+.frame-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  background: transparent;
+}
