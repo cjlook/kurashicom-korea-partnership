@@ -17,9 +17,14 @@ function slideSrc(page) {
   return `../slides-en/slide-${String(page).padStart(2, "0")}.html`;
 }
 
+function deckBasePath() {
+  const withoutPage = location.pathname.replace(/\/\d+\/?(?:index\.html)?$/, "");
+  return withoutPage.replace(/\/$/, "");
+}
+
 function pageUrl(page) {
   const n = ((page - 1 + TOTAL) % TOTAL) + 1;
-  return `/${n}/`;
+  return `${deckBasePath()}/${n}/`;
 }
 
 function fitSlide() {
